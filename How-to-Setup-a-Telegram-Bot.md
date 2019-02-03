@@ -1,0 +1,1 @@
+To set up a bot you first need to create a telegram account in web.telegram.org.   After you have an account created you need to search for the user BotFather.  When a conversation is initiated with BotFather send the command `/newbot` to create a bot.  Obtain the bot's api token and insert that in index.py under the comments "api key."
