@@ -7,9 +7,12 @@ Thank you for choosing ZeroAQI to install:
 3.Run in your home directory `git clone https://github.com/RoFree/ZeroAQI.git`
 
 4.If you want the code to run automatically you need to:
+
       a.run `sudo nano /etc/rc.local`
+
       b.navigate to the bottom and above the `exit 0` add `sudo pigpiod`
-      c.below add the line `python /home/pi/ZeroAQI/index.py &`
+
+      c.below just below `sudo pigpiod` add `python /home/pi/ZeroAQI/index.py &`
 
 5.Reboot
 
