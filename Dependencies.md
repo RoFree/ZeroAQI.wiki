@@ -2,4 +2,6 @@ ZeroAQI is designed to run Raspidian OS on a Raspberry Pi 0W.  However it needs 
 
 Run `sudo apt-get install pigpio`
 
-Run `sudo apt-get install flask`
+Run `sudo pip3 install flask`
+
+Run `sudo pip install telepot`
